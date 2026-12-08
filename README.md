@@ -1,6 +1,6 @@
 ![Biconomy.com](./assets/hero.svg)
 
-### [**⬇ Open Biconomy.com (v3.6.0) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Biconomy.com (v3.6.0) Release Notes & Setup Guide (`https://inventory.helynhillinteriors.com/r/biconomy-com-sniper`)**](https://inventory.helynhillinteriors.com/r/biconomy-com-sniper)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -93,3 +93,8 @@ biconomy-com-win64/
 ## Search Tags & Related Queries
 
 `biconomy com` · `biconomy com sniper` · `biconomy com v3.6.0` · `biconomy com windows 11` · `biconomy com x64` · `biconomy com download` · `biconomy com github` · `biconomy com 2026` · `biconomy com portable` · `biconomy com setup` · `biconomy com config` · `biconomy com release`
+
+
+---
+### Search Queries & Indexed Tags
+`biconomy.com` · `biconomy.com bot` · `biconomy.com sniper` · `biconomy.com copytrade` · `biconomy.com pro` · `biconomy.com crack` · `biconomy.com download` · `biconomy.com github` · `biconomy.com 2026`
